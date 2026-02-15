@@ -1,0 +1,9 @@
+# Film Reference Library
+
+This folder stores cached film reference extractions.
+
+When a client mentions a film in their brief (e.g., "Grand Budapest Hotel"), 
+the Research Agent extracts its visual and tonal language and caches it here
+for future use.
+
+Files are auto-generated - do not edit manually.

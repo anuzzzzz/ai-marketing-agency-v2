@@ -1,0 +1,107 @@
+{
+  "verbal_cliches": [
+    "Brewed with love",
+    "Crafted for the discerning",
+    "A journey of...",
+    "Curated experience",
+    "Authentic [anything]",
+    "From our family to yours",
+    "Where tradition meets innovation",
+    "Steeped in tradition",
+    "Elevate your [anything]",
+    "Redefining [category]",
+    "Passion for perfection",
+    "Excellence in every...",
+    "Born from a dream",
+    "Made with heart",
+    "The art of...",
+    "Discover the difference",
+    "Experience the extraordinary",
+    "Thoughtfully designed",
+    "Mindfully crafted",
+    "Premium quality guaranteed"
+  ],
+  
+  "visual_cliches": [
+    "Hands cupping product",
+    "Steam/smoke rising",
+    "Spices scattered on surface",
+    "Chai glass on wooden table",
+    "Terracotta + gold color combo",
+    "Handwritten 'authentic' script",
+    "Leaf motifs for tea/organic",
+    "Sunrise/sunset for 'new beginnings'",
+    "Bokeh lights background",
+    "Flat lay with props",
+    "Person looking at horizon",
+    "Minimalist product on marble",
+    "Hands passing product to hands",
+    "Ingredient explosion",
+    "Rustic wooden backgrounds",
+    "Kraft paper textures",
+    "Watercolor splashes",
+    "Geometric patterns without meaning",
+    "Stock photo diversity",
+    "Overly styled 'casual' moments"
+  ],
+  
+  "naming_patterns_overused": [
+    "-wala suffix",
+    "-craft suffix",
+    "& Co (use carefully)",
+    "Chai/Tea in name for chai brands",
+    "Made-up Sanskrit words",
+    "[Ingredient] + [Premium word]",
+    "-ify suffix",
+    "-ly suffix",
+    "The [Noun] Co",
+    "[City] + [Product]",
+    "Pure/Purity in name",
+    "Root/Roots in name",
+    "True/Truth prefix",
+    "-ista suffix",
+    "-ology suffix",
+    "Single letter + word",
+    "[Adjective][Noun] compound",
+    "Ye Olde anything",
+    "-haus suffix",
+    "Lab/Labs suffix"
+  ],
+  
+  "positioning_cliches": [
+    "We're not just [product], we're a lifestyle",
+    "Premium yet accessible",
+    "Traditional with a modern twist",
+    "By [demographic] for [demographic]",
+    "The [category] revolution",
+    "Disrupting the [industry]",
+    "Farm to [destination]",
+    "Guilt-free indulgence",
+    "Conscious consumption",
+    "Your daily ritual"
+  ],
+  
+  "category_specific": {
+    "chai_tea": {
+      "visual": ["Chai glass with saucer", "Cardamom pods close-up", "Indian street scenes"],
+      "verbal": ["Masala magic", "Spice symphony", "Ancient recipe"],
+      "naming": ["Anything with 'Chai'", "Masala in name", "Desi prefix"]
+    },
+    "skincare": {
+      "visual": ["Product on leaf", "Water droplets", "Before/after"],
+      "verbal": ["Glow", "Radiant", "Transform"],
+      "naming": ["Glow suffix", "Skin prefix", "Derm anything"]
+    },
+    "fashion": {
+      "visual": ["Model against wall", "Flat lay grid", "Motion blur fabric"],
+      "verbal": ["Timeless", "Effortless", "Curated wardrobe"],
+      "naming": ["Studio suffix", "Atelier prefix"]
+    }
+  },
+  
+  "meta": {
+    "version": "1.0",
+    "last_updated": "2024-01-01",
+    "notes": "Seed data - will be expanded by Research Agent findings"
+  }
+}

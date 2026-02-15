@@ -1,0 +1,60 @@
+{
+  "_instructions": "Fill in this template and pass to run_workflow(). Remove this _instructions field before use.",
+  
+  "project_type": "new_brand",
+  
+  "product_description": "premium chai tea brand",
+  "market": "India",
+  "price_point": "premium",
+  "specific_price": "₹500 per 100g",
+  "sales_channels": ["D2C", "Retail stores"],
+  "competitors": ["Competitor 1", "Competitor 2", "Competitor 3"],
+  "differentiator": "What makes you unique",
+  
+  "ideal_customer": {
+    "name": "Customer Name",
+    "age": "32",
+    "job": "Job Title",
+    "city": "City",
+    "typical_day": "Description of their typical day",
+    "values": "What they care about"
+  },
+  "problem_solved": "What problem do you solve for them",
+  "current_alternatives": "What they currently use instead",
+  "online_presence": ["Instagram", "LinkedIn"],
+  
+  "brand_film": {
+    "film": "Film Name",
+    "why": "Why this film represents your brand"
+  },
+  "brand_personality": "How your brand would act at a party",
+  "admired_brands": [
+    {"brand": "Brand 1", "why": "Why you admire it"},
+    {"brand": "Brand 2", "why": "Why you admire it"}
+  ],
+  "brand_anti_feel": "What your brand should NEVER feel like",
+  "unexpected_element": "The paradox or tension in your brand",
+  
+  "design_direction": ["Minimal", "Premium/Luxurious"],
+  "colors_love": "Colors you love",
+  "colors_hate": "Colors you hate",
+  "typography_feel": "Modern / Sans-serif / Clean",
+  "imagery_style": "Photography (real products/people)",
+  "reference_images": null,
+  
+  "deliverables": [
+    "Brand names",
+    "Taglines",
+    "Brand story",
+    "Voice guidelines",
+    "Logomark concepts",
+    "Color palette",
+    "Typography recommendations"
+  ],
+  
+  "must_include_words": null,
+  "must_exclude_words": "words, to, avoid",
+  "existing_assets": null,
+  "domain_requirements": [".com required", ".in acceptable"],
+  "budget_tier": "growth"
+}

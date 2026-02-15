@@ -1,0 +1,9 @@
+# Brand Reference Library
+
+This folder stores cached brand reference extractions.
+
+When a client mentions an admired brand (e.g., "Aesop"), 
+the Research Agent analyzes its identity and caches it here
+for future use.
+
+Files are auto-generated - do not edit manually.

@@ -1,0 +1,33 @@
+# AI Marketing Agency - Dependencies
+# ===================================
+
+# Core LLM & Orchestration
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-anthropic>=0.2.0
+langchain-community>=0.3.0
+
+# Search APIs
+tavily-python>=0.3.0
+
+# Image Generation
+openai>=1.0.0  # For DALL-E 3
+
+# Domain Validation
+python-whois>=0.8.0
+
+# Dashboard
+streamlit>=1.30.0
+
+# Data handling
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Async support
+aiohttp>=3.9.0
+
+# Database (for checkpointing)
+# langgraph includes sqlite support
+
+# Utilities
+rich>=13.0.0  # For nice CLI output during development
